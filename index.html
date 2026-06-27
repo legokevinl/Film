@@ -3,20 +3,21 @@
 <html lang="zh">
 <head>
 <meta charset="UTF-8">
-<title>My Gallery</title>
+<title>My Photo Gallery</title>
 
 <style>
 body {
     margin: 0;
     background: #0b0b0f;
     color: white;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
 }
 
 h1 {
     text-align: center;
     padding: 20px;
     font-weight: 300;
+    letter-spacing: 2px;
 }
 
 .gallery {
@@ -25,22 +26,31 @@ h1 {
     padding: 20px;
 }
 
-@media (max-width: 1200px) { .gallery { column-count: 3; } }
-@media (max-width: 800px) { .gallery { column-count: 2; } }
-@media (max-width: 500px) { .gallery { column-count: 1; } }
+@media (max-width: 1200px) {
+    .gallery { column-count: 3; }
+}
 
-img {
+@media (max-width: 800px) {
+    .gallery { column-count: 2; }
+}
+
+@media (max-width: 500px) {
+    .gallery { column-count: 1; }
+}
+
+.gallery img {
     width: 100%;
     margin-bottom: 12px;
     border-radius: 12px;
     cursor: pointer;
     break-inside: avoid;
+    transition: 0.25s;
     background: #222;
-    transition: 0.3s;
 }
 
-img:hover {
+.gallery img:hover {
     transform: scale(1.02);
+    filter: brightness(1.1);
 }
 
 #lightbox {
@@ -48,181 +58,134 @@ img:hover {
     display: none;
     top: 0; left: 0;
     width: 100%; height: 100%;
-    background: rgba(0,0,0,0.9);
+    background: rgba(0,0,0,0.92);
     justify-content: center;
     align-items: center;
+    z-index: 999;
 }
 
 #lightbox img {
-    max-width: 90%;
-    max-height: 90%;
+    max-width: 92%;
+    max-height: 92%;
+    border-radius: 10px;
 }
 </style>
 </head>
 
 <body>
 
-<h1>📸 My Gallery</h1>
+<h1>📸 My Photo Gallery</h1>
 
-<div class="gallery" id="gallery"></div>
+<div class="gallery">
+<img src="photos/260626000059490001.jpg" loading="lazy">
+<img src="photos/260626000059490002.jpg" loading="lazy">
+<img src="photos/260626000059490003.jpg" loading="lazy">
+<img src="photos/260626000059490004.jpg" loading="lazy">
+<img src="photos/260626000059490005.jpg" loading="lazy">
+<img src="photos/260626000059490006.jpg" loading="lazy">
+<img src="photos/260626000059490007.jpg" loading="lazy">
+<img src="photos/260626000059490008.jpg" loading="lazy">
+<img src="photos/260626000059490009.jpg" loading="lazy">
+<img src="photos/260626000059490010.jpg" loading="lazy">
+<img src="photos/260626000059490011.jpg" loading="lazy">
+<img src="photos/260626000059490012.jpg" loading="lazy">
+<img src="photos/260626000059490014.jpg" loading="lazy">
+<img src="photos/260626000059490016.jpg" loading="lazy">
+<img src="photos/260626000059490018.jpg" loading="lazy">
+<img src="photos/260626000059490019.jpg" loading="lazy">
+<img src="photos/260626000059490020.jpg" loading="lazy">
+<img src="photos/260626000059490021.jpg" loading="lazy">
+<img src="photos/260626000059490022.jpg" loading="lazy">
+<img src="photos/260626000059490023.jpg" loading="lazy">
+<img src="photos/260626000059490024.jpg" loading="lazy">
+<img src="photos/260626000059490025.jpg" loading="lazy">
+<img src="photos/260626000059490026.jpg" loading="lazy">
+<img src="photos/260626000059490028.jpg" loading="lazy">
+<img src="photos/260626000059490029.jpg" loading="lazy">
+<img src="photos/260626000059490030.jpg" loading="lazy">
+<img src="photos/260626000059490031.jpg" loading="lazy">
+<img src="photos/260626000059490032.jpg" loading="lazy">
+<img src="photos/260626000059490033.jpg" loading="lazy">
+<img src="photos/260626000059490034.jpg" loading="lazy">
+<img src="photos/260626000059490035.jpg" loading="lazy">
+<img src="photos/260626000059490036.jpg" loading="lazy">
+<img src="photos/260626000059500002.jpg" loading="lazy">
+<img src="photos/260626000059500003.jpg" loading="lazy">
+<img src="photos/260626000059500005.jpg" loading="lazy">
+<img src="photos/260626000059500006.jpg" loading="lazy">
+<img src="photos/260626000059500007.jpg" loading="lazy">
+<img src="photos/260626000059500008.jpg" loading="lazy">
+<img src="photos/260626000059500009.jpg" loading="lazy">
+<img src="photos/260626000059500010.jpg" loading="lazy">
+<img src="photos/260626000059500011.jpg" loading="lazy">
+<img src="photos/260626000059500012.jpg" loading="lazy">
+<img src="photos/260626000059500013.jpg" loading="lazy">
+<img src="photos/260626000059500014.jpg" loading="lazy">
+<img src="photos/260626000059500015.jpg" loading="lazy">
+<img src="photos/260626000059500017.jpg" loading="lazy">
+<img src="photos/260626000059500018.jpg" loading="lazy">
+<img src="photos/260626000059500019.jpg" loading="lazy">
+<img src="photos/260626000059500020.jpg" loading="lazy">
+<img src="photos/260626000059500021.jpg" loading="lazy">
+<img src="photos/260626000059500022.jpg" loading="lazy">
+<img src="photos/260626000059500023.jpg" loading="lazy">
+<img src="photos/260626000059500024.jpg" loading="lazy">
+<img src="photos/260626000059500025.jpg" loading="lazy">
+<img src="photos/260626000059500026.jpg" loading="lazy">
+<img src="photos/260626000059500027.jpg" loading="lazy">
+<img src="photos/260626000059500028.jpg" loading="lazy">
+<img src="photos/260626000059500031.jpg" loading="lazy">
+<img src="photos/260626000059500032.jpg" loading="lazy">
+<img src="photos/260626000059500033.jpg" loading="lazy">
+<img src="photos/260626000059500034.jpg" loading="lazy">
+<img src="photos/260626000059500035.jpg" loading="lazy">
+<img src="photos/260626000059500036.jpg" loading="lazy">
+<img src="photos/260626000059510001.jpg" loading="lazy">
+<img src="photos/260626000059510002.jpg" loading="lazy">
+<img src="photos/260626000059510003.jpg" loading="lazy">
+<img src="photos/260626000059510004.jpg" loading="lazy">
+<img src="photos/260626000059510005.jpg" loading="lazy">
+<img src="photos/260626000059510008.jpg" loading="lazy">
+<img src="photos/260626000059510009.jpg" loading="lazy">
+<img src="photos/260626000059510010.jpg" loading="lazy">
+<img src="photos/260626000059510011.jpg" loading="lazy">
+<img src="photos/260626000059510012.jpg" loading="lazy">
+<img src="photos/260626000059510013.jpg" loading="lazy">
+<img src="photos/260626000059510014.jpg" loading="lazy">
+<img src="photos/260626000059510015.jpg" loading="lazy">
+<img src="photos/260626000059510016.jpg" loading="lazy">
+<img src="photos/260626000059510017.jpg" loading="lazy">
+<img src="photos/260626000059510019.jpg" loading="lazy">
+<img src="photos/260626000059510020.jpg" loading="lazy">
+<img src="photos/260626000059510022.jpg" loading="lazy">
+<img src="photos/260626000059510023.jpg" loading="lazy">
+<img src="photos/260626000059510024.jpg" loading="lazy">
+<img src="photos/260626000059510025.jpg" loading="lazy">
+<img src="photos/260626000059510027.jpg" loading="lazy">
+<img src="photos/260626000059510028.jpg" loading="lazy">
+<img src="photos/260626000059510031.jpg" loading="lazy">
+<img src="photos/260626000059510032.jpg" loading="lazy">
+<img src="photos/260626000059510033.jpg" loading="lazy">
+<img src="photos/260626000059510035.jpg" loading="lazy">
+<img src="photos/260626000059510036.jpg" loading="lazy">
+<img src="photos/260626000059510037.jpg" loading="lazy">
+<img src="photos/260626000059510038.jpg" loading="lazy">
+
+</div>
 
 <div id="lightbox" onclick="this.style.display='none'">
     <img id="lightbox-img">
 </div>
 
 <script>
-const photosPath = "photos/";
-const images = [
-    "260626000059490001.jpg",
-    "260626000059490002.jpg",
-    "260626000059490003.jpg",
-    "260626000059490004.jpg",
-    "260626000059490005.jpg",
-    "260626000059490006.jpg",
-    "260626000059490007.jpg",
-    "260626000059490008.jpg",
-    "260626000059490009.jpg",
-    "260626000059490010.jpg",
-    "260626000059490011.jpg",
-    "260626000059490012.jpg",
-    "260626000059490014.jpg",
-    "260626000059490016.jpg",
-    "260626000059490018.jpg",
-    "260626000059490019.jpg",
-    "260626000059490020.jpg",
-    "260626000059490021.jpg",
-    "260626000059490022.jpg",
-    "260626000059490023.jpg",
-    "260626000059490024.jpg",
-    "260626000059490025.jpg",
-    "260626000059490026.jpg",
-    "260626000059490028.jpg",
-    "260626000059490029.jpg",
-    "260626000059490030.jpg",
-    "260626000059490031.jpg",
-    "260626000059490032.jpg",
-    "260626000059490033.jpg",
-    "260626000059490034.jpg",
-    "260626000059490035.jpg",
-    "260626000059490036.jpg",
-    "260626000059500002.jpg",
-    "260626000059500003.jpg",
-    "260626000059500005.jpg",
-    "260626000059500006.jpg",
-    "260626000059500007.jpg",
-    "260626000059500008.jpg",
-    "260626000059500009.jpg",
-    "260626000059500010.jpg",
-    "260626000059500011.jpg",
-    "260626000059500012.jpg",
-    "260626000059500013.jpg",
-    "260626000059500014.jpg",
-    "260626000059500015.jpg",
-    "260626000059500017.jpg",
-    "260626000059500018.jpg",
-    "260626000059500019.jpg",
-    "260626000059500020.jpg",
-    "260626000059500021.jpg",
-    "260626000059500022.jpg",
-    "260626000059500023.jpg",
-    "260626000059500024.jpg",
-    "260626000059500025.jpg",
-    "260626000059500026.jpg",
-    "260626000059500027.jpg",
-    "260626000059500028.jpg",
-    "260626000059500031.jpg",
-    "260626000059500032.jpg",
-    "260626000059500033.jpg",
-    "260626000059500034.jpg",
-    "260626000059500035.jpg",
-    "260626000059500036.jpg",
-    "260626000059510001.jpg",
-    "260626000059510002.jpg",
-    "260626000059510003.jpg",
-    "260626000059510004.jpg",
-    "260626000059510005.jpg",
-    "260626000059510008.jpg",
-    "260626000059510009.jpg",
-    "260626000059510010.jpg",
-    "260626000059510011.jpg",
-    "260626000059510012.jpg",
-    "260626000059510013.jpg",
-    "260626000059510014.jpg",
-    "260626000059510015.jpg",
-    "260626000059510016.jpg",
-    "260626000059510017.jpg",
-    "260626000059510019.jpg",
-    "260626000059510020.jpg",
-    "260626000059510022.jpg",
-    "260626000059510023.jpg",
-    "260626000059510024.jpg",
-    "260626000059510025.jpg",
-    "260626000059510027.jpg",
-    "260626000059510028.jpg",
-    "260626000059510031.jpg",
-    "260626000059510032.jpg",
-    "260626000059510033.jpg",
-    "260626000059510035.jpg",
-    "260626000059510036.jpg",
-    "260626000059510037.jpg",
-    "260626000059510038.jpg"
-];
-
-const gallery = document.getElementById("gallery");
-
-/* =========================
-   🚀 分批加载（关键优化）
-========================= */
-let index = 0;
-const batchSize = 20;
-
-function loadBatch() {
-    const end = Math.min(index + batchSize, images.length);
-
-    for (let i = index; i < end; i++) {
-        const img = document.createElement("img");
-
-        // 懒加载关键
-        img.dataset.src = photosPath + images[i];
-        img.loading = "lazy";
-
-        gallery.appendChild(img);
-    }
-
-    index = end;
-    observeImages();
-}
-
-loadBatch();
-
-/* =========================
-   👀 IntersectionObserver 懒加载
-========================= */
-function observeImages() {
-    const imgs = document.querySelectorAll("img");
-
-    const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const img = entry.target;
-                if (!img.src) {
-                    img.src = img.dataset.src;
-                }
-                observer.unobserve(img);
-            }
-        });
-    });
-
-    imgs.forEach(img => observer.observe(img));
-}
-
-/* =========================
-   🖼 点击放大
-========================= */
-document.addEventListener("click", e => {
+// 点击放大（极简稳定版）
+document.addEventListener("click", function(e) {
     if (e.target.tagName === "IMG") {
-        document.getElementById("lightbox").style.display = "flex";
-        document.getElementById("lightbox-img").src = e.target.src;
+        const lb = document.getElementById("lightbox");
+        const lbImg = document.getElementById("lightbox-img");
+
+        lb.style.display = "flex";
+        lbImg.src = e.target.src;
     }
 });
 </script>
